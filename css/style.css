@@ -1,0 +1,167 @@
+@import url("https://fonts.google.com/specimen/League+Spartan");
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: hsl(180, 52%, 96%);
+}
+
+.header-block {
+  background-image: url("/assets/images/bg-header-desktop.svg");
+  background-color: hsl(180, 29%, 50%);
+  height: 100px;
+  width: 100%;
+}
+
+@media screen and (max-width: 1440px) {
+  #filter-bar {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    background: hsl(180, 52%, 96%);
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    font-weight: 600;
+    justify-content: space-between;
+  }
+  #filter-bar .filter-tag {
+    background: hsla(180, 8%, 52%, 0.203);
+    color: hsl(180, 29%, 50%);
+    padding: 5px 10px;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  #filter-bar .filter-tag button {
+    border: none;
+    background: hsl(180, 29%, 50%);
+    color: #fff;
+    border-radius: 2px;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+  }
+  #filter-bar .filter-tag button:hover {
+    background-color: #000;
+  }
+  #filter-bar .clear {
+    color: hsl(180, 29%, 50%);
+    cursor: pointer;
+    font-size: 15px;
+    text-decoration: solid 1px underline;
+  }
+  .main-block {
+    padding: 5%;
+  }
+  .main-block .container {
+    display: grid;
+    grid-template-rows: repeat(10, auto);
+    grid-template-columns: repeat(1, 100%);
+    row-gap: 2%;
+  }
+  .main-block .container .character-box {
+    display: grid;
+    grid-template-columns: 10% 38% 52%;
+    grid-template-rows: 100%;
+    border-radius: 6px;
+    box-shadow: 3px 3px 5px 3px hsl(180, 29%, 50%);
+  }
+  .main-block .container .character-box .img-block {
+    padding: 10%;
+    padding-top: 15%;
+  }
+  .main-block .container .character-box .main-data {
+    padding: 5%;
+    padding-left: 6%;
+    display: flex;
+    flex-direction: column;
+    gap: 6%;
+  }
+  .main-block .container .character-box .main-data .md-1 {
+    display: flex;
+    gap: 5%;
+  }
+  .main-block .container .character-box .main-data .md-1 h3 {
+    color: hsl(180, 29%, 50%);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  }
+  .main-block .container .character-box .main-data .md-1 button {
+    border-radius: 15px;
+    padding: 4px 10px;
+    border: none;
+    background-color: hsl(180, 29%, 50%);
+    color: white;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+  .main-block .container .character-box .main-data .md-1 .featured {
+    background-color: black;
+  }
+  .main-block .container .character-box .main-data h2 {
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  }
+  .main-block .container .character-box .main-data h2:hover {
+    color: hsl(180, 29%, 50%);
+    cursor: pointer;
+  }
+  .main-block .container .character-box .main-data .md-2 {
+    display: flex;
+    gap: 5%;
+    color: hsl(180, 8%, 52%);
+    font-family: "League Spartan", "sans-serif";
+  }
+  .main-block .container .character-box .main-right {
+    display: flex;
+    padding: 8%;
+    gap: 8%;
+  }
+  .main-block .container .character-box .main-right .course {
+    background-color: hsla(180, 8%, 52%, 0.203);
+    padding: 1%;
+    border-radius: 7px;
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    font-weight: 600;
+    color: hsl(180, 29%, 50%);
+    height: 25px;
+  }
+  .main-block .container .character-box .main-right .course:hover {
+    background-color: hsl(180, 29%, 50%);
+    cursor: pointer;
+    color: white;
+  }
+  .main-block .container .character-box:hover {
+    cursor: pointer;
+    border-left: solid 5px hsl(180, 29%, 50%);
+  }
+}
+@media screen and (max-width: 375px) {
+  .header-block {
+    height: 50px;
+  }
+  .main-block {
+    padding: 2%;
+    margin-top: 20%;
+  }
+  .main-block .container .character-box {
+    grid-template-columns: 100%;
+    grid-template-rows: 15% 35% 50%;
+  }
+  .main-block .container .character-box .img-block {
+    margin-top: -25%;
+  }
+  .main-block .container .character-box .main-right {
+    padding: 8%;
+    gap: 5%;
+    flex-wrap: wrap;
+  }
+  .main-block .container .character-box .course {
+    padding: 2%;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
